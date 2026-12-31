@@ -1,0 +1,14 @@
+Package: tennisdatabaseapi
+Title: Tennis Results, Rankings and Statistics as Data Frames
+Version: 1.0.0
+Author: Tennis Database API [aut]
+Maintainer: Tennis Database API <TennisDatabaseAPI@users.noreply.github.com>
+Description: Tennis results back to 1877 for men and women, rankings, Elo, draws, head to head, and serve and return statistics from the Tennis Database API, as data frames.
+License: MIT + file LICENSE
+URL: https://tennisdatabaseapi.com, https://github.com/TennisDatabaseAPI/r-sdk
+BugReports: https://github.com/TennisDatabaseAPI/r-sdk/issues
+Depends: R (>= 4.0)
+Imports: curl, jsonlite
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Encoding: UTF-8
